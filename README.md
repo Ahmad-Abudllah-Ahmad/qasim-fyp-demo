@@ -2,29 +2,29 @@
 
 SecureNest is a comprehensive web-based prototype designed to demonstrate a modern emergency response ecosystem. It bridges the gap between users in distress and emergency responders through a responsive and intuitive interface.
 
-## 🚀 Key Features
+## Key Features
 
-### 👤 User Application
+### User Application
 - **SOS Activation**: One-tap emergency alert system.
 - **Medic Profile**: Digital medical ID with essential details (Blood Type, Allergies, Weight) and nearby hospital locator.
 - **Crash Detection**: Simulation mode to demonstrate automated accident detection and reporting.
 - **Contacts Management**: Easy management of emergency contacts.
 - **Settings**: Customizable user preferences and medical profile editing.
 
-### 🚑 Responder Dashboard
+### Responder Dashboard
 - **Real-time Alerts**: Instant visual notifications when an SOS is triggered.
 - **Incident Mapping**: Map visualization of the distress signal location.
 - **Smart Actions**: Quick access to navigation and incident resolution workflows.
 - **Communication Feed**: Integrated chat interface for status updates and resolving incidents.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: React (Vite)
 - **Styling**: Tailwind CSS v4
 - **Icons**: Lucide React
 - **Deployment**: Static build ready (Vercel/Netlify compatible)
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 1. **Clone the repository**
    ```bash
@@ -47,7 +47,7 @@ SecureNest is a comprehensive web-based prototype designed to demonstrate a mode
    npm run build
    ```
 
-## 📱 Usage Guide
+## Usage Guide
 
 - **Switch Views**: Use the bottom navigation bar to switch between Home, Vehicle, SOS, Medic, and Settings.
 - **Simulate Crash**: Go to the **Vehicle** tab and toggle "Crash Detection" to see the automated alert flow.
